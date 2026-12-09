@@ -19,3 +19,9 @@ dist/
 build_deb/
 *.spec
 *.deb
+
+# Android build artifacts
+.venv_android/
+.buildozer/
+android_app/bin/
+*.apk
