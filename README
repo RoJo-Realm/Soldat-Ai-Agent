@@ -41,3 +41,13 @@ pip install -r requirements.txt
 2. On your host PC running Ollama, allow network connections by setting `OLLAMA_HOST=0.0.0.0` and restarting Ollama.
 3. Open **Soldat AI Agent** on your phone, enter your PC's local IP address in the top bar (e.g., `http://192.168.1.50:11434`), and start chatting.
 
+## Windows (`Soldat-AI-Agent-Windows-x64.zip`)
+1. Install [Ollama for Windows](https://ollama.com) and pull the model in Command Prompt or PowerShell:
+   ```cmd
+   ollama pull llama3.2:3b
+   ```
+2. Download **`Soldat-AI-Agent-Windows-x64.zip`** from the [Releases](https://github.com) page and extract it to a folder.
+3. Double-click **`soldat-agent.exe`** to chat manually, or run **`soldat-launcher.exe`** to automatically pause the agent whenever a game opens.
+4. *(Optional)* To start automatically on login, press **`Win + R`**, type **`shell:startup`**, and place a shortcut to **`soldat-launcher.exe`** inside that folder.
+
+
