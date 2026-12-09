@@ -44,11 +44,12 @@ def get_installed_apps() -> list[dict]:
 def build_tools(profile: dict, comrade_title: str) -> dict:
     """Creates and binds tools to the active user profile."""
 
-    def get_current_time() -> str:
-    """Get the current local date and time."""
-    now = datetime.now(ZoneInfo(TIMEZONE)) if TIMEZONE else datetime.now().astimezone()
-    formatted = now.strftime("%A, %B %d, %Y at %I:%M %p %Z")
-    return f"VERIFIED SYSTEM CLOCK: It is currently {formatted}."
+        def get_current_time() -> str:
+        """Get the current local date and time."""
+        now = datetime.now(ZoneInfo(TIMEZONE)) if TIMEZONE else datetime.now().astimezone()
+        formatted = now.strftime("%A, %B %d, %Y at %I:%M %p %Z")
+        return f"VERIFIED SYSTEM CLOCK: It is currently {formatted}."
+
 
 
     def set_rank(new_rank: str) -> str:
