@@ -1,0 +1,39 @@
+# Comrade AI — Lightweight Local Ollama Agent for Linux
+
+A fast, low-resource local AI assistant built with Python and [Ollama](https://ollama.com), designed to run smoothly on modest hardware (16 GB RAM / 2 GB VRAM) and automatically pause itself when you launch a game.
+
+## Features
+- **Low-Resource Friendly:** Tuned for `llama3.2:3b` with live token streaming and compact context windows.
+- **Persistent Identity & Rank:** Asks for your name and its assigned rank on first launch, saving both locally in `profile.json`.
+- **App & File Launcher:** Opens installed Linux desktop applications by name or inspects files to offer matching application choices.
+- **System Clock Integration:** Reads your computer's local date and time accurately.
+- **Game-Aware Watchdog (`launcher.py`):** Automatically starts on desktop login, closes and unloads the AI model from RAM/VRAM when a game launches, and reopens once you exit the game.
+
+## Prerequisites
+1. Install [Ollama](https://ollama.com) and pull the model:
+   ```bash
+   ollama pull llama3.2:3b
+   ```
+2. Python 3.10+ on Linux (tested on Linux Mint).
+
+## Installation
+```bash
+git clone https://github.com
+cd YOUR_REPO_NAME
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Usage
+- **Run manually:**
+  ```bash
+  python agent.py
+  ```
+- **Run with the auto-pausing game watchdog:**
+  ```bash
+  python launcher.py
+  ```
+  *(Tip: Add `.venv/bin/python /path/to/launcher.py` to your Linux desktop's **Startup Applications** to launch automatically on login.)*
+
+**Notice: There was also an issue with Steam Official appearing as a rank, this is an Ollama bug and I was just testing the open application feature, my bad Gaben.**
