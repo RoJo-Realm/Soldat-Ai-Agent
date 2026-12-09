@@ -18,3 +18,4 @@ GAME_KEYWORDS = {
     "rocketleague.exe",
     "minecraft",
 }
+

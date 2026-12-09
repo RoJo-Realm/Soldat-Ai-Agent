@@ -5,3 +5,10 @@ __pycache__/
 profile.json
 rank.json
 
+
+# Build artifacts
+build/
+dist/
+build_deb/
+*.spec
+*.deb
