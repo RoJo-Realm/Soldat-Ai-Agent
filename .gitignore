@@ -12,3 +12,10 @@ dist/
 build_deb/
 *.spec
 *.deb
+
+# Build artifacts
+build/
+dist/
+build_deb/
+*.spec
+*.deb
