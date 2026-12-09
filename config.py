@@ -1,5 +1,4 @@
 import os
-from tzlocal import get_localzone_name  # Or simply use None for system local time
 
 MODEL = "llama3.2:3b"
 TIMEZONE = None  # None = automatically uses the user's local system clock
@@ -17,4 +16,3 @@ GAME_KEYWORDS = {
     "rocketleague.exe",
     "minecraft",
 }
-
